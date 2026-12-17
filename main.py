@@ -15,9 +15,16 @@ DEFAULT_OUTPUT = Path("/output/entry.txt")
 
 
 def validate_entry(text: str) -> str:
-    """Return ``text`` if it is a valid one-line entry, else raise."""
+    """Return ``text`` if it is a valid one-line entry, else raise.
+
+    A valid entry is non-empty, contains no line breaks, has no leading
+    or trailing whitespace (so the written file is exactly the line),
+    and fits within the character limit.
+    """
     if not text.strip():
         raise ValueError("entry must not be empty")
+    if text != text.strip():
+        raise ValueError("entry must not have leading/trailing whitespace")
     if "\n" in text or "\r" in text:
         raise ValueError("entry must be a single line")
     if len(text) > MAX_CHARACTERS:
