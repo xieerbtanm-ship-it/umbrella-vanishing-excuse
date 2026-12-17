@@ -1,7 +1,8 @@
 # Umbrella Vanishing Excuse
 
-[![make.fun bounty](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
-[![make.fun repo](https://make.fun/badge/xieerbtanm-ship-it/umbrella-vanishing-excuse.svg)](https://github.com/xieerbtanm-ship-it/umbrella-vanishing-excuse)
+[![make.fun](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
+[![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/xieerbtanm-ship-it/umbrella-vanishing-excuse/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
+[![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/xieerbtanm-ship-it/umbrella-vanishing-excuse/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
 
 A make.fun entry for the bounty
 `u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68`:
